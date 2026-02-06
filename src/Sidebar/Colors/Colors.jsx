@@ -1,5 +1,5 @@
 import './Colors.css';
-import Input from '../../components/Input';
+import Input from '../../components/Input.jsx';
 
 const Colors = ({ handleChange }) => {
   return (
